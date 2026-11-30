@@ -20,10 +20,6 @@
 
 **Infraestructura y Herramientas**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=digitalocean,vercel,netlify,git,linux,godot" />
-</p>
-**Infraestructura y Herramientas**
-<p align="left">
   <img src="https://skillicons.dev/icons?i=digitalocean,vercel,netlify,git,linux,godot,webstorm,phpstorm" />
 </p>
 <p align="left">
