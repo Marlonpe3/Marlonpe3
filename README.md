@@ -22,6 +22,21 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=digitalocean,vercel,netlify,git,linux,godot" />
 </p>
+**Infraestructura y Herramientas**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=digitalocean,vercel,netlify,git,linux,godot,webstorm,phpstorm" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/DataGrip-000000?style=for-the-badge&logo=datagrip&logoColor=white" />
+</p>
+
+**Diseño y Multimedia**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=figma,xd" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Wondershare_Filmora-07273D?style=for-the-badge&logoColor=white" />
+</p>
 
 ### Contacto
 - **Portafolio / Proyecto:** [buildorigin.tech](https://buildorigin.tech)
